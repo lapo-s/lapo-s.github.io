@@ -4,7 +4,7 @@ Personal website of Lapo Santarlasci — plain HTML/CSS, no build step.
 
 ## Deploy
 1. Create a public GitHub repo named exactly `lapo-s.github.io` (account `lapo-s`).
-2. Upload `index.html`, `.nojekyll` and the `assets/` folder to the repo root.
+2. Upload `index.html`, `robots.txt`, `sitemap.xml`, `.nojekyll` and the `assets/` folder to the repo root.
 3. Settings → Pages → Source: "Deploy from a branch", branch `main`, folder `/ (root)`.
 4. Live in ~1 minute at https://lapo-s.github.io/
 
